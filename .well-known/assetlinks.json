@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.paseit.game",
+      "sha256_cert_fingerprints": [
+        "D1:C6:A0:B2:2A:75:19:12:B3:40:D2:BB:EA:AC:AF:9F:42:43:FA:BE:90:CF:C3:71:EF:19:7B:03:7D:65:BA:7B"
+      ]
+    }
+  }
+]
